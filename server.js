@@ -21,7 +21,7 @@ mongo.connect(DB)
     console.error('Mongo connect error:', err);
   });
 
-app.use(cors({ origin: 'http://localhost:4200' }));
+app.use(cors({ origin: 'https://medicalbill.netlify.app' }));
 app.use(bodyParser.json({ limit: '5mb' }));
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(function (req, res, next) {
