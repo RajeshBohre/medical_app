@@ -21,13 +21,13 @@ mongo.connect(DB)
     console.error('Mongo connect error:', err);
   });
 
-app.use(cors())
+app.use(cors({ origin: 'http://localhost:4200' }));
 app.use(bodyParser.json({ limit: '5mb' }));
 app.use(bodyParser.urlencoded({ extended: true }));
 app.use(function (req, res, next) {
     app.use(function (req, res, next) {
         // Website you wish to allow to connect
-        res.setHeader('Access-Control-Allow-Origin', 'http://127.0.0.1:4200/home, http://127.0.0.1:8082/api/');
+        res.setHeader('Access-Control-Allow-Origin', 'https://medical-app-whl6.onrender.com/api/');
 
         // Request methods you wish to allow
         res.setHeader('Access-Control-Allow-Methods', 'GET, POST, OPTIONS, PUT, PATCH, DELETE');
