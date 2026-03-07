@@ -7,7 +7,7 @@ import { catchError } from 'rxjs/operators';
 })
 export class CommonService {
     // baseUrl should point to your backend (set in environment.ts)
-    private baseUrl: string = 'https://medical-app-whl6.onrender.com';
+    private baseUrl: string = 'https://medical-app-whl6.onrender.com/api';
 
     constructor(private http: HttpClient) {}
 
