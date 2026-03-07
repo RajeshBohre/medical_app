@@ -1,0 +1,46 @@
+
+
+<div class="bill-form-wrapper">
+    <div class="form-header">Add Bill</div>
+
+    <form>
+        <div class="form-row">
+            <label for="invoiceNumber">Invoice Number</label>
+            <input id="invoiceNumber" name="invoiceNumber" [(ngModel)]="invoiceNumber" type="text" placeholder="Enter invoice number" required />
+        </div>
+
+        <div class="form-row">
+            <label for="patientName">Patient Name</label>
+            <input id="patientName" name="patientName" [(ngModel)]="patientName" type="text" placeholder="Enter patient name" required />
+        </div>
+
+        <div class="form-row">
+            <label for="billType">Bill Type</label>
+            <select id="billType" name="billType" [(ngModel)]="billType" required>
+                <option value="" disabled selected>Select bill type</option>
+                <option value="Hospital">Hospital</option>
+                <option value="Medical">Medical</option>
+                <option value="Pathology">Pathology</option>
+            </select>
+        </div>
+
+        <div class="form-row">
+            <label for="billAmount">Bill Amount</label>
+            <input id="billAmount" name="billAmount" [(ngModel)]="billAmount" type="number" step="0.01" min="0" placeholder="0.00" required />
+        </div>
+
+        <div class="form-row">
+            <label for="billDate">Bill Date</label>
+            <input id="billDate" name="billDate" [(ngModel)]="billDate" type="date" required />
+        </div>
+
+        <div class="actions">
+            <button type="submit" (click)="onSubmit()">Save</button>
+        </div>
+    </form>
+</div>
+<p-dialog header="Header" [modal]="true" [(visible)]="displayModal" [style]="{width: '50vw'}">
+    <p>
+        Data saved successfully.
+    </p>
+</p-dialog>
