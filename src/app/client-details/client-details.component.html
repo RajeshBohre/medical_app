@@ -1,13 +1,12 @@
-<div class="app-header" style=" background-color: lightgray; padding: 10px;">
-    <h1>Medical Bill Application</h1>
-   
-  </div>
+<div class="app-header" style=" background-color: rgb(102, 169, 233); padding: 10px;">
+    <h3>Medical Bill Application</h3>
+</div>
 <!-- File: client-details.component.html -->
 <div class="toolbar" style="margin-top:5px; margin-left:10px; display:flex; gap:8px; align-items:center;">
     <button class="btn btn-success" type="button" (click)="createClient()">Create</button>
     <button class="btn btn-primary" type="button" (click)="editClient()" [disabled]="false">Edit</button>
     <button class="btn btn-danger" type="button" (click)="deleteClient()" [disabled]="false">Delete</button>
-    <button class="btn btn-danger" type="button" (click)="downloadPdf()" [disabled]="false">Download PDF</button>
+    <button class="btn btn-danger" type="button" (click)="downloadPdf()" [disabled]="false"> PDF</button>
 </div>
 <div class="client-details" style="margin-top: 5px;">
     <!-- Toolbar: quick filter, actions -->

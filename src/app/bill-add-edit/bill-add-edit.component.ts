@@ -96,5 +96,9 @@ export class BillAddEditComponent {
     });
   }
 }
-}
+backToList(): void {
   
+  // Navigate back to the client details list (you can use Angular Router for this)
+  window.history.back(); // simple way to go back, or use this.router.navigate(['/client-details']);  
+}
+}

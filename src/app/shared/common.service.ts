@@ -56,4 +56,10 @@ export class CommonService {
             catchError(this.handleError)
         );
     }
+    getPassBills(): Observable<any> {
+        const url = `${this.baseUrl}/getPassBills`; // adjust route to match your backend
+        return this.http.get<any>(url).pipe(
+            catchError(this.handleError)
+        );
+    }
 }
